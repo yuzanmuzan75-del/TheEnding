@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.mws.theending"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.mws.theending"
